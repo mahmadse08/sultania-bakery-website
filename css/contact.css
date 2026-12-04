@@ -1,0 +1,70 @@
+/* Two-column layout */
+.contact-container { display: flex; gap: 25px; flex-wrap: wrap; width: 100%; align-items: flex-start; }
+
+/* Bakery details & menu showcase image */
+.contact-info {
+    flex: 1;
+    min-width: 290px;
+    background-color: #2a9d8f;
+    color: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+}
+
+.contact-info h3 { margin-bottom: 10px; color: #fefae0; }
+.contact-info p { margin-bottom: 8px; }
+
+/* Home image inside contact tab */
+.menu-poster {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin-top: 15px;
+    border: 2px solid #fefae0;
+}
+
+/* Customer message form */
+#contact-form {
+    flex: 1.2;
+    min-width: 300px;
+    background-color: #eef7fc;
+    padding: 28px;
+    border: 2px solid #3a86ff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact-form h3 { margin-bottom: 14px; color: #1b4965; }
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; font-weight: bold; margin-bottom: 5px; color: #1b4965; }
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #62b6cb;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+/* Submit button at bottom right with hover & click color/radius effect */
+#contact-form .btn {
+    background-color: #1b4965;
+    align-self: flex-end;
+    margin-top: 5px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+#contact-form .btn:hover {
+    background-color: #2a9d8f;
+    border-radius: 25px;
+}
+
+#contact-form .btn:active {
+    background-color: #ee6c4d;
+    border-radius: 30px;
+}

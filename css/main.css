@@ -1,0 +1,109 @@
+/* Basic page setup */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7fafc;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Clean professional header (no background image) */
+header {
+    background-color: #1b4965;
+    color: #ffffff;
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #62b6cb;
+}
+
+/* Fixed circular logo badge */
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #cae9ff;
+}
+
+#logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 3px;
+    border: 2px solid #62b6cb;
+}
+
+nav ul { list-style: none; display: flex; gap: 15px; }
+nav a { color: #ffffff; text-decoration: none; padding: 8px 16px; border-radius: 5px; font-weight: bold; }
+nav a:hover, .active { background-color: #ee6c4d; }
+
+main { flex: 1; width: 100%; padding: 35px 5%; }
+
+/* Home tab background image applied only to main area */
+.home-bg {
+    background-image: linear-gradient(rgba(247, 250, 252, 0.88), rgba(247, 250, 252, 0.88)), url('../images/background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Top bakery welcome banner */
+#hero {
+    background: linear-gradient(135deg, #1b4965, #2a9d8f);
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+#hero h1 { font-size: 40px; margin-bottom: 10px; }
+#hero p { font-size: 18px; margin-bottom: 20px; }
+
+.btn {
+    display: inline-block;
+    background-color: #ee6c4d;
+    color: #ffffff;
+    padding: 10px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.section-title { text-align: center; font-size: 28px; margin-bottom: 25px; color: #1b4965; }
+
+/* 6-Box Grid for Home Tab */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.feature-box { padding: 24px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+.box-1 { background: #eef7fc; border-top: 5px solid #3a86ff; }
+.box-2 { background: #edf9f4; border-top: 5px solid #2a9d8f; }
+.box-3 { background: #fff3ed; border-top: 5px solid #ee6c4d; }
+.box-4 { background: #f4f1fc; border-top: 5px solid #7b2cbf; }
+.box-5 { background: #fefae8; border-top: 5px solid #e9c46a; }
+.box-6 { background: #fdf0f5; border-top: 5px solid #e05780; }
+
+/* Clean professional footer (no background image) */
+footer {
+    background-color: #133144;
+    color: #e0fbfc;
+    text-align: center;
+    padding: 16px;
+    border-top: 3px solid #62b6cb;
+    margin-top: auto;
+}
