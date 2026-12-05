@@ -48,6 +48,6 @@ sultania-bakery-website/
 ---
 
 ## Group Members & Individual Contributions
-1. **Muhammad Ahmad** (`26F-3017`) – Home Page (`index.html`), Global Layout & Logo Styling (`css/main.css`), and GitHub Repository Setup.
-2. **Ateeq Ur Rehman** (`26F-3037`) – Products Page (`products.html`), Product Grid Styling (`css/products.css`), and LinkedIn Project Showcase.
+1. **Muhammad Ahmad** (`26F-3017`) – Home Page (`index.html`), Global Layout & Logo Styling (`css/main.css`), and GitHub Repository Setup and LinkedIn Project Showcase.and creat logo.
+2. **Ateeq Ur Rehman** (`26F-3037`) – Products Page (`products.html`), Product Grid Styling (`css/products.css`),
 3. **Hamza Asghar** (`26F-3027`) – Contact Page (`contact.html`), Form Styling (`css/contact.css`), and Project Documentation.
