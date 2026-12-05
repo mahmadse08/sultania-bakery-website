@@ -25,7 +25,7 @@ A responsive, multi-page static business website built from scratch using **HTML
 
 ## Technologies Used
 * **HTML5:** Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`, `<form>`).
-* **CSS3:** External modular stylesheets (`main.css`, `products.css`, `contact.css`) utilizing Flexbox, CSS Grid, linear gradients, and `:hover` / `:active` transitions.
+* **CSS:** External modular stylesheets (`main.css`, `products.css`, `contact.css`) utilizing Flexbox, CSS Grid, linear gradients, and `:hover` / `:active` transitions.
 * **Git & GitHub:** Version control and public repository hosting.
 
 ---
